@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>論文研究文獻索引 · 林宏益 · 邊緣 AI 裝置生成式模型治理研究</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Segoe UI", "Microsoft JhengHei", "PingFang TC", sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #F7F8FC;
+    color: #1A1F36;
+    line-height: 1.6;
+  }
+  header {
+    background: linear-gradient(135deg, #1E2761 0%, #13174A 100%);
+    color: #FFFFFF;
+    padding: 40px 48px 32px;
+    border-bottom: 4px solid #D4A53A;
+  }
+  header h1 {
+    margin: 0 0 8px 0;
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  header .sub {
+    color: #CADCFC;
+    font-size: 16px;
+    font-style: italic;
+    letter-spacing: 1px;
+  }
+  header .meta {
+    color: #8A93AD;
+    font-size: 13px;
+    margin-top: 20px;
+  }
+  main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 32px 48px 64px;
+  }
+  .intro {
+    background: #FFFFFF;
+    border-left: 4px solid #2C8C8C;
+    padding: 20px 28px;
+    margin-bottom: 32px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+  .intro h2 {
+    margin: 0 0 12px 0;
+    color: #1E2761;
+    font-size: 18px;
+  }
+  .intro p {
+    margin: 8px 0;
+    font-size: 14px;
+    color: #4F5876;
+  }
+  .quick-nav {
+    background: #FFFFFF;
+    padding: 16px 24px;
+    border-radius: 8px;
+    margin-bottom: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  }
+  .quick-nav a {
+    display: inline-block;
+    margin: 4px 8px 4px 0;
+    padding: 6px 14px;
+    background: #1E2761;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+  .quick-nav a:hover { background: #D4A53A; }
+  section {
+    background: #FFFFFF;
+    margin-bottom: 28px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  }
+  section h2 {
+    background: #1E2761;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 18px 28px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  section h2 .icon { color: #D4A53A; margin-right: 10px; }
+  section h2 .count {
+    float: right;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  section .desc {
+    padding: 16px 28px;
+    background: #F7F8FC;
+    border-bottom: 1px solid #DCE0EC;
+    font-size: 14px;
+    color: #4F5876;
+  }
+  section .desc strong { color: #1E2761; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  th, td {
+    padding: 11px 16px;
+    text-align: left;
+    border-bottom: 1px solid #DCE0EC;
+    vertical-align: top;
+    font-size: 13.5px;
+  }
+  th {
+    background: #F7F8FC;
+    color: #1E2761;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 11px;
+  }
+  tr:hover td { background: #FAFBFE; }
+  .filename {
+    font-family: "Consolas", "SF Mono", "Cascadia Code", monospace;
+    color: #1E2761;
+    font-weight: 600;
+    font-size: 12.5px;
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 10.5px;
+    font-weight: 600;
+    margin-right: 6px;
+  }
+  .badge-pdf { background: #FCEEED; color: #B23A38; }
+  .badge-docx { background: #E8F0FE; color: #1A5FB4; }
+  .badge-html { background: #FFF8E1; color: #976D00; }
+  .badge-pptx { background: #FFF1E5; color: #C44A1B; }
+  .badge-txt { background: #EAF6F4; color: #1B6B6B; }
+  .badge-ps1 { background: #F0E8FE; color: #5A2DA0; }
+  .badge-folder { background: #F5F5F5; color: #555555; }
+  .priority-star { color: #D4A53A; font-weight: 700; margin-left: 4px; }
+  .subfolder {
+    background: #FAFBFE;
+  }
+  .subfolder td:first-child {
+    padding-left: 36px;
+    color: #4F5876;
+  }
+  .empty-note {
+    padding: 16px 28px;
+    color: #8A93AD;
+    font-style: italic;
+    font-size: 13px;
+  }
+  footer {
+    text-align: center;
+    padding: 24px;
+    color: #8A93AD;
+    font-size: 12px;
+  }
+  footer a { color: #1E2761; text-decoration: none; }
+  .law-region-eu { background: #E8F0FE; color: #1A5FB4; }
+  .law-region-us { background: #FFF8E1; color: #976D00; }
+  .law-region-tw { background: #EAF6F4; color: #1B6B6B; }
+  /* ===== Timeline 樣式 ===== */
+  .timeline-legend {
+    padding: 14px 28px; background: #FFFFFF;
+    border-bottom: 1px solid #DCE0EC;
+    font-size: 13px;
+  }
+  .timeline-legend span {
+    display: inline-block; margin-right: 18px; padding: 3px 10px;
+    border-radius: 4px; font-weight: 600; font-size: 12px;
+  }
+  .tl-eu { background: #E8F0FE; color: #1A5FB4; border-left: 3px solid #1A5FB4; }
+  .tl-us { background: #FFF8E1; color: #976D00; border-left: 3px solid #C99A00; }
+  .tl-asia { background: #EAF6F4; color: #1B6B6B; border-left: 3px solid #1B6B6B; }
+  .tl-cn { background: #FCEEED; color: #B23A38; border-left: 3px solid #B23A38; }
+  .timeline {
+    position: relative; padding: 28px 28px 28px 28px;
+    background: #FFFFFF;
+  }
+  .timeline::before {
+    content: ''; position: absolute;
+    left: 110px; top: 28px; bottom: 28px;
+    width: 2px; background: #DCE0EC;
+  }
+  .tl-row {
+    position: relative; display: flex;
+    margin-bottom: 14px; min-height: 44px;
+    align-items: flex-start;
+  }
+  .tl-year {
+    width: 92px; flex-shrink: 0; text-align: right;
+    padding-right: 22px; padding-top: 4px;
+    font-family: "Consolas", monospace;
+    font-size: 13px; font-weight: 700; color: #1E2761;
+  }
+  .tl-dot {
+    position: absolute; left: 104px; top: 10px;
+    width: 14px; height: 14px; border-radius: 50%;
+    background: #FFFFFF; border: 3px solid #1E2761; z-index: 2;
+  }
+  .tl-dot.star { background: #D4A53A; border-color: #D4A53A; box-shadow: 0 0 0 3px rgba(212,165,58,0.25); }
+  .tl-card {
+    margin-left: 142px; padding: 9px 14px;
+    background: #F7F8FC; border-radius: 6px;
+    flex: 1; font-size: 13.5px; line-height: 1.55;
+  }
+  .tl-card.is-eu { background: #E8F0FE; border-left: 3px solid #1A5FB4; }
+  .tl-card.is-us { background: #FFF8E1; border-left: 3px solid #C99A00; }
+  .tl-card.is-asia { background: #EAF6F4; border-left: 3px solid #1B6B6B; }
+  .tl-card.is-cn { background: #FCEEED; border-left: 3px solid #B23A38; }
+  .tl-card .tl-flag { font-weight: 700; margin-right: 6px; }
+  .tl-card .tl-title { font-weight: 700; color: #1E2761; }
+  .tl-card .tl-meta { color: #5A6378; font-size: 12px; margin-top: 3px; }
+  .tl-card.milestone { box-shadow: 0 0 0 2px #D4A53A; }
+  /* 三軸對照表 */
+  .three-model {
+    margin: 0; padding: 18px 28px 24px;
+    background: #FFFFFF;
+  }
+  .three-model h3 {
+    margin: 0 0 12px 0; color: #1E2761; font-size: 15px;
+  }
+  .model-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px;
+  }
+  .model-card {
+    padding: 14px 16px; border-radius: 8px;
+    border-top: 4px solid;
+  }
+  .model-card.eu { background: #F4F8FE; border-color: #1A5FB4; }
+  .model-card.us { background: #FFFCF0; border-color: #C99A00; }
+  .model-card.asia { background: #F0F7F5; border-color: #1B6B6B; }
+  .model-card h4 {
+    margin: 0 0 6px 0; font-size: 14px;
+  }
+  .model-card.eu h4 { color: #1A5FB4; }
+  .model-card.us h4 { color: #976D00; }
+  .model-card.asia h4 { color: #1B6B6B; }
+  .model-card .tag {
+    display: inline-block; padding: 2px 8px; border-radius: 10px;
+    font-size: 11px; font-weight: 700; margin-bottom: 8px;
+    background: rgba(0,0,0,0.06);
+  }
+  .model-card ul { margin: 6px 0 0 0; padding-left: 18px; font-size: 12.5px; line-height: 1.6; color: #2C3650; }
+  .model-card li { margin-bottom: 3px; }
+  /* ===== Art./Recital 名詞表樣式 ===== */
+  .legal-acronym {
+    padding: 18px 28px 8px; background: #FFFFFF;
+  }
+  .legal-acronym table { margin-bottom: 18px; }
+  .legal-acronym th { background: #F0E8FE; color: #5A2DA0; font-size: 11px; }
+  .legal-acronym .abbr {
+    font-family: "Consolas", monospace; font-weight: 700;
+    color: #5A2DA0; font-size: 13px;
+  }
+  /* ===== AI vs GenAI 範疇圖 ===== */
+  .scope-diagram {
+    padding: 24px 28px; background: #FFFFFF;
+    border-bottom: 1px solid #DCE0EC;
+  }
+  .scope-diagram h3 {
+    margin: 0 0 14px 0; color: #1E2761; font-size: 15px;
+  }
+  .nested-circles {
+    display: flex; justify-content: center;
+    padding: 18px 0;
+  }
+  .ring-ai {
+    background: #F4F8FE; border: 2px solid #1A5FB4;
+    border-radius: 14px; padding: 18px 24px 14px;
+    width: 100%;
+  }
+  .ring-ai-title {
+    text-align: center; color: #1A5FB4;
+    font-weight: 700; margin-bottom: 12px; font-size: 14px;
+  }
+  .ai-row { display: flex; gap: 12px; }
+  .ai-cat {
+    flex: 1; background: #FFFFFF;
+    border-radius: 8px; padding: 10px 12px;
+    border-top: 3px solid;
+    font-size: 12px;
+  }
+  .ai-cat-discriminative { border-color: #C99A00; }
+  .ai-cat-genai { border-color: #B23A38; background: #FFF8F8; }
+  .ai-cat-ml { border-color: #1B6B6B; }
+  .ai-cat h5 {
+    margin: 0 0 6px 0; font-size: 13px; font-weight: 700;
+  }
+  .ai-cat-discriminative h5 { color: #976D00; }
+  .ai-cat-genai h5 { color: #B23A38; }
+  .ai-cat-ml h5 { color: #1B6B6B; }
+  .ai-cat ul { margin: 0; padding-left: 16px; line-height: 1.55; color: #4F5876; }
+  .scope-note {
+    background: #FFFEF5; border-left: 3px solid #D4A53A;
+    padding: 12px 18px; margin-top: 14px; font-size: 13px;
+    color: #4F5876; border-radius: 0 6px 6px 0;
+  }
+  .scope-note strong { color: #1E2761; }
+  /* ===== 跨法整合表特殊欄位 ===== */
+  .check-yes { color: #1E7B3A; font-weight: 700; font-size: 14px; }
+  .check-partial { color: #D4A53A; font-weight: 700; font-size: 14px; }
+  .check-no { color: #B23A38; font-weight: 700; font-size: 14px; }
+  .star-need { color: #D4A53A; font-weight: 700; }
+  /* ===== 法規詳解卡片樣式 ===== */
+  .law-detail-card {
+    background: #FFFFFF;
+    border-radius: 8px;
+    padding: 18px 22px;
+    margin-bottom: 16px;
+    border-left: 5px solid;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+  }
+  .law-detail-card.dsa { border-color: #1A5FB4; }
+  .law-detail-card.gdpr { border-color: #2C8C8C; }
+  .law-detail-card.aild { border-color: #D4A53A; }
+  .law-detail-card.tool { border-color: #5A2DA0; }
+  .law-detail-card .ld-header {
+    display: flex; justify-content: space-between; align-items: baseline;
+    margin-bottom: 4px;
+  }
+  .law-detail-card .ld-title {
+    font-size: 17px; font-weight: 700; color: #1E2761;
+  }
+  .law-detail-card .ld-title-en {
+    font-size: 13px; color: #5A6378; font-weight: 500; margin-left: 8px;
+  }
+  .law-detail-card .ld-badges { white-space: nowrap; }
+  .law-detail-card .ld-badge {
+    display: inline-block; padding: 3px 10px; border-radius: 4px;
+    font-size: 11px; font-weight: 700; margin-left: 6px;
+  }
+  .badge-regulation { background: #E8F0FE; color: #1A5FB4; }
+  .badge-directive { background: #FFF8E1; color: #976D00; }
+  .badge-draft { background: #FCEEED; color: #B23A38; }
+  .badge-tool { background: #F0E8FE; color: #5A2DA0; }
+  .badge-status-active { background: #EAF6F4; color: #1B6B6B; }
+  .badge-status-draft { background: #FFF1E5; color: #C44A1B; }
+  .law-detail-card .ld-onesent {
+    font-style: italic; color: #4F5876;
+    background: #F7F8FC; padding: 8px 12px; border-radius: 4px;
+    margin: 8px 0 12px 0; font-size: 13.5px;
+  }
+  .law-detail-card .ld-row {
+    display: flex; padding: 5px 0; border-bottom: 1px dashed #E5E8F0;
+    font-size: 13px;
+  }
+  .law-detail-card .ld-row:last-child { border-bottom: none; }
+  .law-detail-card .ld-label {
+    width: 120px; flex-shrink: 0; font-weight: 700; color: #1E2761;
+  }
+  .law-detail-card .ld-value { flex: 1; color: #2C3650; line-height: 1.6; }
+  .law-detail-card .ld-value ul {
+    margin: 2px 0 0 0; padding-left: 18px;
+  }
+  .law-detail-card .ld-value li { margin-bottom: 2px; }
+  .law-detail-card .ld-value code {
+    background: #F0E8FE; color: #5A2DA0;
+    padding: 1px 6px; border-radius: 3px; font-size: 12px;
+  }
+  .law-detail-card .ld-relevance {
+    background: #FFFEF5; border-left: 3px solid #D4A53A;
+    padding: 8px 12px; margin-top: 10px; font-size: 13px;
+    color: #4F5876; border-radius: 0 4px 4px 0;
+  }
+  .law-detail-card .ld-relevance strong { color: #C00000; }
+
+  .filename-text {
+    font-family: "Consolas", "SF Mono", "Cascadia Code", monospace;
+    color: #1E2761;
+    font-weight: 600;
+    font-size: 12.5px;
+  }
+  .github-banner {
+    background: linear-gradient(90deg, #FFF8E1 0%, #FFF1E5 100%);
+    border-left: 4px solid #C99A00;
+    padding: 18px 28px;
+    margin: 20px 48px 28px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    font-size: 14px;
+    color: #4F5876;
+  }
+  .github-banner strong { color: #976D00; }
+  .github-banner a { color: #1E2761; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>99 參考資料</h1>
+  <div class="sub">邊緣 AI 裝置生成式模型治理研究 — 文獻與法規索引(GitHub 公開版)</div>
+  <div class="meta">林宏益 · 政治大學 EMBA 文科資組 · 指導教授 馮震宇 博士 · 索引建立 2026-05-08</div>
+</header>
+<div class="github-banner">
+  <strong>📌 GitHub 公開版本說明</strong><br>
+  本頁面為論文研究材料之公開索引,主要供指導教授與審查委員查閱研究範圍與文獻基礎。<strong>實際 PDF / docx / 內部資料未上傳 GitHub</strong>(避免授權、商業敏感、智財爭議)。<br>
+  <span style="font-size:13px;">• 外部官方法規 URL(EUR-Lex、moda、arXiv 等)維持可點擊;本機檔案僅保留檔名以利檢索。</span><br>
+  <span style="font-size:13px;">• 如需查閱具體檔案內容,請聯絡研究者:<strong>林宏益</strong>(davidlin0720@gmail.com)</span>
+</div>
+
+
+<main>
+
+<div class="intro">
+  <h2>使用說明</h2>
+  <p><strong>本資料夾為「外部素材庫」</strong> — 所有從外部來源下載 / 蒐集的原始資料 (法規 PDF、授權條款原文、學術文獻、產業報告、公司內部教材) 統一收錄於此,不在此處進行修改。</p>
+  <p><strong>研究分析工件</strong> (Excel 矩陣、Markdown 索引、重點整理 docx) 放在主目錄之 <code>04_法規_條款追蹤/</code>。</p>
+  <p><strong>論文撰寫產出</strong> (緒論、文獻回顧、各章節) 放在主目錄之 <code>06_章節草稿/</code>。</p>
+  <p><strong>引用規則</strong>:本資料夾之檔案僅供研究參考。論文正式引用須使用該法規 / 文獻之官方書目資訊 (例如 EUR-Lex 之官方版號、SSRN 之 paper ID),不引用本機檔名。</p>
+</div>
+
+<div class="quick-nav">
+  <strong style="margin-right: 12px; color: #4F5876;">快速跳轉:</strong>
+  <a href="#sec-timeline">全球立法時間軸</a>
+  <a href="#sec-genai">EU 條文 × GenAI</a>
+  <a href="#sec-laws">法規</a>
+  <a href="#sec-licenses">授權條款</a>
+  <a href="#sec-internal">公司內部教學</a>
+  <a href="#sec-academic">學術文獻</a>
+  <a href="#sec-industry">產業報告</a>
+
+</div>
+
+<!-- ============= 全球 AI 立法時間軸 ============= -->
+<section id="sec-timeline">
+  <h2><span class="icon">🌐</span>全球 AI 立法時間軸 (1996-2026)<span class="count">三法域 × 治理典範對照</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>本表整理全球主要 AI 治理法規之立法時序與典範定位,作為論文第二章文獻回顧、第六章三法域比較之視覺化依據。<strong>★ 為里程碑事件</strong>。資料整合自:詹婷怡(2026)政大科管所演講 P88-97、EUR-Lex、Federal Register、National Conference of State Legislatures、台灣全國法規資料庫。
+  </div>
+  <div class="timeline-legend">
+    <strong style="color:#1E2761;margin-right:14px;">圖例:</strong>
+    <span class="tl-eu">🇪🇺 歐盟</span>
+    <span class="tl-us">🇺🇸 美國</span>
+    <span class="tl-asia">🇹🇼 🇯🇵 🇰🇷 亞洲</span>
+    <span class="tl-cn">🇨🇳 中國</span>
+    <span style="color:#D4A53A;font-weight:700;">★ 里程碑</span>
+  </div>
+
+  <div class="timeline">
+
+    <div class="tl-row">
+      <div class="tl-year">1996</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">Section 230 (Communications Decency Act)</span>
+        <div class="tl-meta">平台中介者責任免除原則。AI 生成內容適用爭議至今未解,訴訟焦點。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">1998</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">DMCA §512 (Digital Millennium Copyright Act)</span>
+        <div class="tl-meta">著作權 Safe Harbor 機制。對 AI 訓練資料使用之適用為新興爭議。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2016 / 2018</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-eu">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">GDPR Art. 22 — 自動化決策權利</span>
+        <div class="tl-meta">2016/679 通過、2018/05 生效。雖非 AI 專法,Art. 22 對自動化決策的規範被視為「AI 監理的隱性起點」。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2022 / 03</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-cn">
+        <span class="tl-flag">🇨🇳</span><span class="tl-title">《互聯網信息服務算法推薦管理規定》</span>
+        <div class="tl-meta">中國分散式 AI 立法之起點。比 EU AI Act 早 2 年,但屬「分項規定」非「基本法」。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2023 / 01</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-cn">
+        <span class="tl-flag">🇨🇳</span><span class="tl-title">《互聯網信息服務深度合成管理規定》</span>
+        <div class="tl-meta">全球首部針對 deepfake / 深度合成之專法。AI 內容標識、防止濫用。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2023 / 08</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-cn">
+        <span class="tl-flag">🇨🇳</span><span class="tl-title">《生成式人工智能服務管理暫行辦法》</span>
+        <div class="tl-meta">全球首部針對 GenAI 服務之專法。內容安全、算法備案、訓練資料合規。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2023 / 10</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">Executive Order 14110 (拜登)</span>
+        <div class="tl-meta">「安全、可靠、值得信賴的 AI 開發與使用」。聯邦機構紅隊測試要求。<strong style="color:#B23A38;">已於 2025/1 被川普 EO 14179 部分廢除</strong>。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2024 / 03</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">田納西 ELVIS Act</span>
+        <div class="tl-meta">美國第一部 deepfake / 聲音複製專法。<strong>★ 對 ASUS 預載 TTS、語音助手之直接影響</strong>。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2024 / 05</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">科羅拉多 AI Act (SB24-205)</span>
+        <div class="tl-meta">美國第一部「全面性」AI 法 (州級)。仿 EU AI Act 結構,2026/02 生效。高風險 AI 系統義務。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2024 / 08</div>
+      <div class="tl-dot star"></div>
+      <div class="tl-card is-eu milestone">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">★ EU AI Act (Regulation 2024/1689)</span>
+        <div class="tl-meta"><strong>世界首部全面性 AI 法規</strong>。風險分四級,最高罰 7% 全球年營收。詹婷怡 (2026, P88) 引用語。本研究第五章核心法源。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2024 / 12</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-eu">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">新產品責任指令 (Directive 2024/2853)</span>
+        <div class="tl-meta">把「軟體」與「AI 系統」明確納入「產品」定義。OEM 負客觀責任、舉證責任倒置。本研究第四章核心法源。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2024 / 12</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-asia">
+        <span class="tl-flag">🇰🇷</span><span class="tl-title">韓國 AI 基本法</span>
+        <div class="tl-meta">「繼歐盟之後全世界第二部國家級立法」(詹婷怡, 2026, P89)。預計 2026/01 實施。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2025 / 01</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-us">
+        <span class="tl-flag">🇺🇸</span><span class="tl-title">Executive Order 14179 (川普)</span>
+        <div class="tl-meta">「移除阻礙美國 AI 領導地位的障礙」。撤銷拜登 EO 14110 之 AI 安全要求。<strong>反映美式「加速創新」立場</strong>(詹婷怡, P92)。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2025 / 05</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-asia">
+        <span class="tl-flag">🇯🇵</span><span class="tl-title">日本 AI 促進法 (AI Promotion Act)</span>
+        <div class="tl-meta">促進 AI 研發與利用,不設重罰機制。多以原則、指引、標準為主。設首席 AI 官員制度。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2025 / 12 / 23</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-asia">
+        <span class="tl-flag">🇹🇼</span><span class="tl-title">台灣 AI 基本法 — 立法院三讀通過</span>
+        <div class="tl-meta">七大治理原則、傘形架構。<strong style="color:#C00000;">中央主管機關為國科會(NSTC),非 MODA</strong>(MODA 在第 5、16 條扮演風險分類框架等關鍵協助角色)。對私部門無直接強制處罰。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2026 / 01 / 14</div>
+      <div class="tl-dot star"></div>
+      <div class="tl-card is-asia milestone">
+        <span class="tl-flag">🇹🇼</span><span class="tl-title">★ 台灣《人工智慧基本法》正式公布施行</span>
+        <div class="tl-meta">第 18 條:各部會應於 <strong>2 年內(2028/01 前)完成配套法規之制(訂)定、修正或廢止</strong>。包括《著作權法》、個資法、消保法等之 AI 配套修正。<strong>對私部門目前無直接罰則</strong>,但子法陸續發布後合規壓力將上升。<span class="filename-text">查看全 20 條</span></div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2026 / 02</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-eu">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">EU AI Act 禁止類條款 (Art. 5) 生效</span>
+        <div class="tl-meta">禁止社交評分、操縱性 AI、特定生物辨識等高風險用途。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2026 / 08</div>
+      <div class="tl-dot"></div>
+      <div class="tl-card is-eu">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">EU AI Act GPAI 條款 (Art. 51-55) 生效</span>
+        <div class="tl-meta">通用型 AI (GPAI) 義務啟動。對 Llama / Phi / Gemma / Mistral 等 OEM 預載模型有直接影響。</div>
+      </div>
+    </div>
+
+    <div class="tl-row">
+      <div class="tl-year">2027 / 08</div>
+      <div class="tl-dot star"></div>
+      <div class="tl-card is-eu milestone">
+        <span class="tl-flag">🇪🇺</span><span class="tl-title">★ EU AI Act 全面適用</span>
+        <div class="tl-meta">高風險 AI 義務 (Art. 6-15)、透明度義務 (Art. 50) 全面生效。<strong>對 OEM 而言,從現在到此日為合規黃金準備期</strong>。</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 三軸治理典範對照 -->
+  <div class="three-model">
+    <h3>三軸治理典範對照</h3>
+    <div class="model-grid">
+      <div class="model-card eu">
+        <span class="tag">規則導向 Rule-based</span>
+        <h4>🇪🇺 歐盟模式</h4>
+        <ul>
+          <li>大政府、嚴格罰則</li>
+          <li>風險分級制度</li>
+          <li>CE 標示與認證明確</li>
+          <li>1 部統一法 + 配套指令</li>
+          <li>對 OEM:<strong>規則清楚但成本高</strong></li>
+        </ul>
+      </div>
+      <div class="model-card us">
+        <span class="tag">市場導向 Market-based</span>
+        <h4>🇺🇸 美國模式</h4>
+        <ul>
+          <li>創新優先、減少監管</li>
+          <li>聯邦無全面性 AI 法</li>
+          <li>50 州法律拼盤</li>
+          <li>訴訟驅動 + 改朝換代翻盤</li>
+          <li>對 OEM:<strong>表面寬鬆,實則合規不確定性最高</strong></li>
+        </ul>
+      </div>
+      <div class="model-card asia">
+        <span class="tag">混合導向 Hybrid / Umbrella</span>
+        <h4>🇹🇼 台灣模式</h4>
+        <ul>
+          <li>傘形架構</li>
+          <li>七大原則性立法</li>
+          <li>授權 MODA 訂風險分類</li>
+          <li>無直接私部門罰則</li>
+          <li>對 OEM:<strong>短期壓力低,中期看子法修正</strong></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= EU 條文導讀 × GenAI 對照 ============= -->
+<section id="sec-genai">
+  <h2><span class="icon">📖</span>EU 條文導讀 × GenAI 對照<span class="count">名詞 + 條文 + 範疇 + 跨法 + 四部詳解</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>本區整合三件事供論文寫作參考:(1) 歐盟法規條文符號之中譯對照(Art. / Recital / Annex);(2) EU AI Act 對 GenAI 之核心條文清單;(3) GenAI 為何「跨法」— 單靠 AI Act 無法完整覆蓋,需整合著作權法、產品責任、CRA、GDPR 等多部法律。寫第一章名詞定義、第二章文獻回顧、第五章服務層時必看。
+  </div>
+
+  <!-- 1. 法規符號縮寫表 -->
+  <div class="legal-acronym">
+    <h3 style="margin:0 0 10px 0;color:#1E2761;font-size:15px;">▎ 1. 歐盟法規條文符號中譯</h3>
+    <table>
+      <thead>
+        <tr><th style="width:14%">縮寫</th><th style="width:24%">全稱</th><th style="width:14%">中文</th><th>範例與說明</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="abbr">Art.</span></td><td>Article</td><td><strong>條</strong></td><td>Art. 50 = 第 50 條。EU AI Act 共有 113 條 Articles</td></tr>
+        <tr><td><span class="abbr">Para.</span></td><td>Paragraph</td><td>項</td><td>Art. 50(1) = 第 50 條第 1 項</td></tr>
+        <tr><td><span class="abbr">Subpara.</span></td><td>Sub-paragraph</td><td>款</td><td>Art. 50(1)(a) = 第 50 條第 1 項第 a 款</td></tr>
+        <tr><td><span class="abbr">Recital</span></td><td>Recital</td><td><strong>序言 / 前言</strong></td><td>Recital 99 = 序言第 99 段。法律解釋之依據,非規範條文。EU AI Act 共 180 段</td></tr>
+        <tr><td><span class="abbr">Annex</span></td><td>Annex</td><td><strong>附件</strong></td><td>Annex IX = 附件 IX。EU AI Act 共 13 個 Annexes</td></tr>
+        <tr><td><span class="abbr">§</span></td><td>Section</td><td>款 / 節</td><td>美式法律偏多用,如 17 U.S.C. § 512</td></tr>
+        <tr><td><span class="abbr">Reg.</span></td><td>Regulation</td><td>規則 / 規章</td><td>Regulation (EU) 2024/1689 = AI Act 之正式編號</td></tr>
+        <tr><td><span class="abbr">Dir.</span></td><td>Directive</td><td>指令</td><td>Directive (EU) 2024/2853 = 新產品責任指令</td></tr>
+        <tr><td><span class="abbr">OJ</span></td><td>Official Journal</td><td>歐盟公報</td><td>引用時通常加 "OJ L XXX, dd/mm/yyyy, p. X"</td></tr>
+        <tr><td><span class="abbr">CJEU</span></td><td>Court of Justice of the EU</td><td>歐盟法院</td><td>歐盟最高司法機關,判例縮寫如 C-XXX/YY</td></tr>
+      </tbody>
+    </table>
+    <div class="scope-note"><strong>論文引用建議:</strong>引用歐盟法規時,應精確至「條 + 項 + 款」,例如 <code>Regulation (EU) 2024/1689, Art. 50(1)(c)</code>。引用「序言」時建議寫成 <code>Recital 99</code>(代表立法理由,非強制效力)。</div>
+  </div>
+
+  <!-- 2. EU AI Act 對 GenAI 之核心條文 -->
+  <div class="legal-acronym">
+    <h3 style="margin:24px 0 10px 0;color:#1E2761;font-size:15px;">▎ 2. EU AI Act 對 GenAI 之核心條文</h3>
+    <div style="padding:0 0 8px 0;font-size:13px;color:#5A6378;">EU AI Act 在七個地方明確規範 GenAI,主要集中於 GPAI(通用型 AI 模型)章節。</div>
+    <table>
+      <thead>
+        <tr><th style="width:18%">條文</th><th style="width:28%">主題</th><th style="width:32%">內容</th><th>對 ASUS / OEM 之影響</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="abbr">Art. 3(63)</span></td><td><strong>GPAI 定義</strong></td><td>「具有顯著一般性、能執行廣泛不同任務」之模型</td><td>Llama / GPT / Gemma / Phi / Mistral 全部適用此定義</td></tr>
+        <tr><td><span class="abbr">Art. 50</span> <span class="priority-star">★★★</span></td><td><strong>透明度義務</strong></td><td>「使用 AI 生成或操縱內容(deepfake、合成音訊、生成文字)」必須清楚標示為 AI 生成</td><td><strong>ASUS 預載 TTS、AI 配圖、AI 寫作助手都要標示</strong></td></tr>
+        <tr><td><span class="abbr">Art. 51</span></td><td>具系統性風險之 GPAI</td><td>10²⁵ FLOPs 以上算力訓練之模型(目前約 GPT-4 / Gemini Ultra 等級)</td><td>OEM 預載之模型多未達此門檻,但需追蹤上游</td></tr>
+        <tr><td><span class="abbr">Art. 52</span></td><td>系統性風險評估</td><td>具系統性風險之 GPAI 提供者須通報歐盟委員會</td><td>OEM 為散布者,須確認上游已通報</td></tr>
+        <tr><td><span class="abbr">Art. 53</span> <span class="priority-star">★★</span></td><td><strong>GPAI 提供者義務</strong></td><td>(a) 技術文件 (b) 下游使用文件 (c) <strong>著作權合規政策</strong> (d) 訓練資料摘要</td><td>OEM 採購預載模型時,須索取提供者之這四份文件</td></tr>
+        <tr><td><span class="abbr">Art. 54</span></td><td>非歐盟 GPAI 提供者授權代表</td><td>非歐盟提供者需指定歐盟代表</td><td>OEM 採購美國 / 中國模型時須確認</td></tr>
+        <tr><td><span class="abbr">Art. 55</span></td><td>具系統性風險之 GPAI 額外義務</td><td>模型評估、對抗測試、事件通報、能耗揭露</td><td>觀察用</td></tr>
+        <tr><td><span class="abbr">Art. 56</span></td><td>GPAI 行為準則</td><td>自願性 Code of Practice,業界事實標準</td><td>2025 年起發布,可作為合規方針</td></tr>
+        <tr><td><span class="abbr">Recital 99-105</span></td><td>解釋 GenAI 為 GPAI 之典型樣態</td><td>立法理由說明 GenAI 何以納入 GPAI 規範</td><td>論文引用之解釋依據</td></tr>
+        <tr><td><span class="abbr">Annex IX, XI, XII</span></td><td>GPAI 文件格式要求</td><td>提供者需揭露之資訊清單</td><td>OEM 索取文件之 checklist</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 3. AI vs GenAI 範疇關係 -->
+  <div class="scope-diagram">
+    <h3>▎ 3. AI 與 GenAI 之範疇關係</h3>
+    <div class="nested-circles">
+      <div class="ring-ai">
+        <div class="ring-ai-title">人工智慧 (AI / Artificial Intelligence)</div>
+        <div class="ai-row">
+          <div class="ai-cat ai-cat-discriminative">
+            <h5>判別式 AI</h5>
+            <ul>
+              <li>影像分類</li>
+              <li>物件偵測 (YOLO)</li>
+              <li>人臉辨識</li>
+              <li>STT 語音辨識</li>
+              <li>OCR</li>
+              <li>推薦系統</li>
+            </ul>
+          </div>
+          <div class="ai-cat ai-cat-genai">
+            <h5>生成式 AI (GenAI) ★ 本研究範圍</h5>
+            <ul>
+              <li>LLM (GPT, Llama, Gemini)</li>
+              <li>圖像生成 (Stable Diffusion)</li>
+              <li>語音複製 (TTS, ElevenLabs)</li>
+              <li>音樂生成 (Suno)</li>
+              <li>影片生成 (Sora, Veo)</li>
+              <li>3D / 多模態 (GPT-4o)</li>
+            </ul>
+          </div>
+          <div class="ai-cat ai-cat-ml">
+            <h5>傳統 ML / 其他</h5>
+            <ul>
+              <li>決策樹</li>
+              <li>線性迴歸</li>
+              <li>SVM</li>
+              <li>強化學習</li>
+              <li>符號 AI</li>
+              <li>異常偵測</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scope-note">
+      <strong>關鍵釐清</strong>:技術範疇上 GenAI ⊂ AI(GenAI 是 AI 之子集);<strong>但</strong>規範範疇上 GenAI 觸及之法律議題(著作權、肖像權、跨境資料、deepfake、營業秘密)反而比一般 AI 規範更廣,需整合多部法律。<strong>本研究選擇 GenAI 為範圍,係因其為 OEM 預載軟體之主要法律風險來源。</strong>
+    </div>
+  </div>
+
+  <!-- 4. GenAI 跨法整合表 -->
+  <div class="legal-acronym">
+    <h3 style="margin:8px 0 10px 0;color:#1E2761;font-size:15px;">▎ 4. GenAI 跨法整合表 — 為何 EU AI Act 不夠</h3>
+    <div style="padding:0 0 10px 0;font-size:13px;color:#5A6378;">下表呈現 GenAI 各議題之法源整合需求。<span class="check-yes">✓</span> = 該法律有規範;<span class="check-partial">△</span> = 部分規範;<span class="check-no">✗</span> = 未涵蓋,需其他法律。<strong>本研究價值即在於整合「多部法律 × 三層治理 × 雙軸支援」。</strong></div>
+    <table>
+      <thead>
+        <tr>
+          <th style="width:30%">GenAI 議題</th>
+          <th style="width:14%">EU AI Act</th>
+          <th>還需要哪些法律</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>模型訓練、輸出標示</strong></td><td><span class="check-yes">✓</span> Art. 50, 51-55</td><td>—</td></tr>
+        <tr><td><strong>訓練資料著作權</strong></td><td><span class="check-partial">△</span> 部分(Art. 53(1)(c))</td><td><span class="star-need">★</span> InfoSoc 指令 2019/790 Art. 4(TDM 例外)</td></tr>
+        <tr><td><strong>AI 生成內容著作權</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> 各國著作權法(台 §3、§5)、美國 USCO 政策報告</td></tr>
+        <tr><td><strong>聲音複製、肖像權、deepfake 詐騙</strong></td><td><span class="check-partial">△</span> 標示義務(Art. 50)</td><td><span class="star-need">★</span> GDPR(生物資料)、美國各州 ELVIS Act、台灣個資法、肖像權</td></tr>
+        <tr><td><strong>平台內容責任</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> DSA 2022/2065、Section 230</td></tr>
+        <tr><td><strong>產品缺陷責任(預載軟體)</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> 新產品責任指令 2024/2853(軟體即產品)</td></tr>
+        <tr><td><strong>跨境資料(雲端 GenAI 路由)</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> GDPR Schrems II / SCC / 適足性決定</td></tr>
+        <tr><td><strong>資安(Cyber Resilience)</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> CRA 2024/2847、EUCC(歐盟通用準則認證)</td></tr>
+        <tr><td><strong>營業秘密(prompt 上雲外洩)</strong></td><td><span class="check-no">✗</span> 沒寫</td><td><span class="star-need">★</span> EU 營業秘密指令 2016/943、台灣營業秘密法</td></tr>
+        <tr><td><strong>消費者保護(預載 AI 之揭露)</strong></td><td><span class="check-partial">△</span> Art. 50</td><td><span class="star-need">★</span> 消保法 §7、UCPD 不公平商業行為指令</td></tr>
+      </tbody>
+    </table>
+    <div class="scope-note">
+      <strong>論文寫法建議</strong>:第二章文獻回顧可寫「依本研究整理(見表 2-X),GenAI 之治理涉及至少 10 個法律議題,其中 EU AI Act 僅完整涵蓋『模型訓練與輸出標示』一項,其餘八項需整合 EU、台灣、美國共九部其他法律,此即本研究主張『三層治理 × 雙軸支援』整合框架之必要性。」
+    </div>
+  </div>
+
+  <!-- 5. 四部主要 EU 法規詳解 -->
+  <div class="legal-acronym">
+    <h3 style="margin:24px 0 10px 0;color:#1E2761;font-size:15px;">▎ 5. 四部主要 EU 法規詳解(DSA / GDPR / AI Liability Directive / AI Act Explorer)</h3>
+    <div style="padding:0 0 10px 0;font-size:13px;color:#5A6378;">前三個是<strong>法律</strong>,第四個是<strong>工具</strong>(很多人會搞混)。每張卡片含正式名稱、核心機制、罰則與跟本研究之關係。</div>
+
+    <!-- 速查總表 -->
+    <table style="margin-bottom: 16px;">
+      <thead>
+        <tr><th style="width:18%">英文</th><th style="width:18%">中文</th><th style="width:14%">性質</th><th style="width:24%">編號 / 狀態</th><th>已在索引中?</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>DSA</strong> (Digital Services Act)</td><td><strong>數位服務法</strong></td><td><span class="badge badge-regulation">EU Regulation</span></td><td>Reg. (EU) 2022/2065,2024/02 全面適用</td><td>✅ 法規/EU/</td></tr>
+        <tr><td><strong>GDPR</strong> (General Data Protection Regulation)</td><td><strong>一般資料保護規則</strong>(亦譯通用資料保護規則)</td><td><span class="badge badge-regulation">EU Regulation</span></td><td>Reg. (EU) 2016/679,2018/05 生效</td><td>✅ 法規/EU/</td></tr>
+        <tr><td><strong>AI Liability Directive</strong></td><td><strong>人工智慧責任指令(草案)</strong></td><td><span class="badge badge-directive">EU Directive</span> <span class="badge badge-draft">草案</span></td><td>COM(2022) 496 final,<strong style="color:#B23A38;">立法停滯</strong></td><td>✅ 法規/EU/(草案)</td></tr>
+        <tr><td><strong>AI Act Explorer</strong></td><td><strong>AI 法案查詢工具 / 導覽器</strong></td><td><span class="badge badge-tool">工具(非法律)</span></td><td>Future of Life Institute 建置</td><td>✅ 法規查詢輔助工具</td></tr>
+      </tbody>
+    </table>
+
+    <!-- DSA 卡片 -->
+    <div class="law-detail-card dsa">
+      <div class="ld-header">
+        <div>
+          <span class="ld-title">1. DSA — 數位服務法</span>
+          <span class="ld-title-en">Digital Services Act</span>
+        </div>
+        <div class="ld-badges">
+          <span class="ld-badge badge-regulation">EU Regulation</span>
+          <span class="ld-badge badge-status-active">已生效</span>
+        </div>
+      </div>
+      <div class="ld-onesent">「規範線上平台、中介服務、市場、社群媒體之歐盟法規。」</div>
+      <div class="ld-row">
+        <div class="ld-label">完整正式名</div>
+        <div class="ld-value"><code>Regulation (EU) 2022/2065</code> of the European Parliament and of the Council on a Single Market For Digital Services and amending Directive 2000/31/EC</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">核心機制</div>
+        <div class="ld-value">
+          <ul>
+            <li><strong>通知與行動(Notice and Action)機制</strong> — 對非法內容</li>
+            <li><strong>透明度報告</strong></li>
+            <li><strong>超大型線上平台(VLOP, Very Large Online Platform)額外義務</strong></li>
+            <li><strong>風險評估</strong></li>
+          </ul>
+        </div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">罰則</div>
+        <div class="ld-value">最高 <strong style="color:#B23A38;">6% 全球年營收</strong></div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">跟本研究關係</div>
+        <div class="ld-value">OEM 預載 chatbot、AI 助手如被認定為「中介服務」,可能適用</div>
+      </div>
+      <div class="ld-relevance"><strong>論文章節對應</strong>:第二章 §2.4 中介者責任;第五章 §5.4 中介者責任理論之新適用</div>
+    </div>
+
+    <!-- GDPR 卡片 -->
+    <div class="law-detail-card gdpr">
+      <div class="ld-header">
+        <div>
+          <span class="ld-title">2. GDPR — 一般資料保護規則</span>
+          <span class="ld-title-en">General Data Protection Regulation</span>
+        </div>
+        <div class="ld-badges">
+          <span class="ld-badge badge-regulation">EU Regulation</span>
+          <span class="ld-badge badge-status-active">已生效</span>
+        </div>
+      </div>
+      <div class="ld-onesent">「全球最具影響力的個資保護法,所有處理歐盟居民個資之企業都要遵守。」</div>
+      <div class="ld-row">
+        <div class="ld-label">完整正式名</div>
+        <div class="ld-value"><code>Regulation (EU) 2016/679</code> on the protection of natural persons with regard to the processing of personal data and on the free movement of such data</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">核心機制</div>
+        <div class="ld-value">
+          <ul>
+            <li><strong>Art. 6</strong> — 處理個資之合法基礎(同意 / 契約 / 法律義務 / 重大利益 / 公務 / 正當利益)</li>
+            <li><strong>Art. 13-14</strong> — 告知義務</li>
+            <li><strong>Art. 22</strong> — 自動化決策之拒絕權(★ AI 監理隱性源頭)</li>
+            <li><strong>Art. 25</strong> — Privacy by Design / by Default</li>
+            <li><strong>Schrems II</strong> — 跨境傳輸 SCC 與 TIA</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">罰則</div>
+        <div class="ld-value">最高 <strong style="color:#B23A38;">4% 全球年營收</strong> 或 2,000 萬歐元(取較高者)</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">跟本研究關係</div>
+        <div class="ld-value">預載 GenAI 處理使用者輸入(prompt 含個資)、雲端路由跨境傳輸、混合架構之資料治理</div>
+      </div>
+      <div class="ld-relevance"><strong>論文章節對應</strong>:第六章 §6.5 跨境資料揭露;第七章 §7.2 三層交叉風險地圖(個資維度)</div>
+    </div>
+
+    <!-- AI Liability Directive 卡片 -->
+    <div class="law-detail-card aild">
+      <div class="ld-header">
+        <div>
+          <span class="ld-title">3. AI Liability Directive — 人工智慧責任指令(草案)</span>
+          <span class="ld-title-en">AI Liability Directive</span>
+        </div>
+        <div class="ld-badges">
+          <span class="ld-badge badge-directive">EU Directive</span>
+          <span class="ld-badge badge-status-draft">草案 · 立法停滯</span>
+        </div>
+      </div>
+      <div class="ld-onesent">「補強新產品責任指令在 AI 過失損害之民事責任,但目前立法進度緩慢,可能被擱置。」</div>
+      <div class="ld-row">
+        <div class="ld-label">完整正式名</div>
+        <div class="ld-value">Proposal for a Directive on adapting non-contractual civil liability rules to artificial intelligence,<code>COM(2022) 496 final</code></div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">核心機制</div>
+        <div class="ld-value">
+          <ul>
+            <li><strong>訴訟舉證減輕</strong>(presumption of causation)— 受害者不需證明 AI 內部運作,只要證明損害與 AI 系統有關聯</li>
+            <li><strong>證據揭露命令</strong>(disclosure of evidence)— 法院可命令 AI 系統提供者揭露技術資訊</li>
+            <li><strong>過失責任</strong>(complement to 客觀責任之新產品責任指令)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">目前狀態</div>
+        <div class="ld-value"><strong style="color:#B23A38;">立法卡關中</strong> — 2025 年初歐盟委員會曾考慮撤回,目前處於不確定狀態</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">跟本研究關係</div>
+        <div class="ld-value"><strong>觀察用</strong> — 引用時要說明這是「草案」,且立法前景不明</div>
+      </div>
+      <div class="ld-relevance"><strong>論文章節對應</strong>:第二章 §2.4 中介者責任與新產品責任指令(註腳提及草案動態);第九章 §9.6 研究限制(監理動態變化)</div>
+    </div>
+
+    <!-- AI Act Explorer 卡片 -->
+    <div class="law-detail-card tool">
+      <div class="ld-header">
+        <div>
+          <span class="ld-title">4. AI Act Explorer — AI 法案查詢工具</span>
+          <span class="ld-title-en">⚠ 不是法律!是工具!</span>
+        </div>
+        <div class="ld-badges">
+          <span class="ld-badge badge-tool">工具(非法律)</span>
+        </div>
+      </div>
+      <div class="ld-onesent">「Future of Life Institute(FLI)做的線上工具,可以互動式瀏覽 EU AI Act 全文,按條文 / 風險等級 / 義務主體 / 時程查詢。」</div>
+      <div class="ld-row">
+        <div class="ld-label">網址</div>
+        <div class="ld-value"><a href="https://artificialintelligenceact.eu/ai-act-explorer/" target="_blank">https://artificialintelligenceact.eu/ai-act-explorer/</a></div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">建置者</div>
+        <div class="ld-value"><strong>Future of Life Institute</strong>(由 MIT 物理學家 Max Tegmark 創辦的非營利機構)</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">功能</div>
+        <div class="ld-value">
+          <ul>
+            <li>完整 113 條 + 180 段 Recitals 互動瀏覽</li>
+            <li>條文間交叉跳轉</li>
+            <li>按關鍵字搜尋</li>
+            <li>按風險等級篩選</li>
+            <li>按義務主體(提供者 / 部署者 / 散布者 / 進口商)篩選</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">為什麼好用</div>
+        <div class="ld-value">EU AI Act 原始 PDF 是 458 頁,看起來很可怕;Explorer 把它變成可瀏覽的網頁,適合您每次寫論文要查條文時用</div>
+      </div>
+      <div class="ld-row">
+        <div class="ld-label">⚠️ 注意</div>
+        <div class="ld-value">
+          <ul>
+            <li>它<strong>不是官方工具</strong>,但業界、學界廣泛採用</li>
+            <li>引用條文時,<strong style="color:#B23A38;">仍須引用官方 EUR-Lex 版本</strong>,不能引用 Explorer</li>
+            <li>但作為「閱讀輔助工具」,寫論文時極為方便</li>
+          </ul>
+        </div>
+      </div>
+      <div class="ld-relevance"><strong>使用建議</strong>:今晚把 AI Act Explorer 設成瀏覽器書籤,寫論文時要查 Art. 50 / Art. 53 等條文一鍵直達,比翻 PDF 省一萬倍時間。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============= 法規 ============= -->
+<section id="sec-laws">
+  <h2><span class="icon">⚖</span>法規 (Laws & Regulations)<span class="count">21 個檔案 / 6 個子資料夾 + 分析工具</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>本資料夾包含兩類內容:<strong>(A) 子資料夾</strong> — 三法域 (歐盟、美國、台灣) 之 AI 治理相關法規原文;<strong>(B) 父層級檔案</strong> — 對前述法規進行整理、比較、追蹤之研究分析工具 (Excel、docx、md)。論文寫作時,引用法規原文用 (A);本人之研究觀點來自 (B)。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%">檔案 / 資料夾</th>
+        <th style="width: 16%">類型</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename">📁 <span class="filename-text">EU/</span></td><td><span class="badge badge-folder">資料夾</span></td><td>歐盟法規 (5 個英文 PDF)</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">EU_2024-1689_AI_Act_EN.pdf</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-pdf law-region-eu">PDF</span></td><td><strong>歐盟人工智慧法 (EU AI Act)</strong>。Regulation (EU) 2024/1689,2024/08 生效。風險分四級 (禁止/高/有限/最小),罰則最高 7% 全球年營收。第五章 (服務層) 與第七章 (整合層) 核心法源。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">EU_2024-2853_Product_Liability_EN.pdf</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-pdf law-region-eu">PDF</span></td><td><strong>新產品責任指令</strong>。Directive (EU) 2024/2853,2024/12 生效。把「軟體」與「AI 系統」明確納入「產品」定義,廠商負客觀責任,舉證責任倒置。第四章 (產品層) 核心法源。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">EU_2022-2065_DSA_EN.pdf</span> <span class="priority-star">★★</span></td><td><span class="badge badge-pdf law-region-eu">PDF</span></td><td><strong>數位服務法 (DSA)</strong>。Regulation (EU) 2022/2065,2024/02 全面適用。中介者責任、平台透明度、Notice and Action 機制。AI PC 預載 chatbot 可能適用。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">EU_2016-679_GDPR_EN.pdf</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-pdf law-region-eu">PDF</span></td><td><strong>一般資料保護規則 (GDPR)</strong>。Regulation (EU) 2016/679,2018/05 生效。AI 處理使用者資料之合規義務 (Art. 6 / 13-14 / 22 / 25)。第六章 (使用者溝通層) 引用。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">EU_AI_Liability_Directive_Draft_EN.pdf</span> <span class="priority-star">★</span></td><td><span class="badge badge-pdf law-region-eu">PDF</span></td><td><strong>AI 責任指令草案</strong> COM(2022) 496 final。補強新產品責任指令在 AI 過失損害之民事責任。立法進度緩慢,觀察用。</td></tr>
+
+      <tr><td class="filename">📁 <span class="filename-text">US/</span></td><td><span class="badge badge-folder">資料夾</span></td><td>美國法規 (3 PDF + 2 HTML / PDF)</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">US_EO14110_AI_Executive_Order.pdf</span> <span class="priority-star">★★</span></td><td><span class="badge badge-pdf law-region-us">PDF</span></td><td><strong>拜登政府 AI 行政命令 EO 14110</strong>。2023/10/30 簽署。聯邦機構 AI 安全測試、紅隊演練要求。2025 起部分被川普政府之 EO 14179 廢除或修訂,引用時須註明版本日期。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">US_DMCA_512_Title17_Chapter5.pdf</span> <span class="priority-star">★★</span></td><td><span class="badge badge-pdf law-region-us">PDF</span></td><td><strong>17 U.S.C. § 512 — DMCA Section 512</strong>。Safe Harbor 機制,ISP 在符合條件時免除著作權侵害責任。對 AI 服務之適用為新興爭議。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">US_Section_230_CDA.html</span> <span class="priority-star">★★</span></td><td><span class="badge badge-html law-region-us">HTML</span></td><td><strong>47 U.S.C. § 230 — Section 230 (CDA)</strong>。平台中介者言論責任免除,但不適用於著作權。AI 生成內容之適用為訴訟焦點。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">US_USCO_AI_Report_Part1_Digital_Replicas.pdf</span> <span class="priority-star">★★</span></td><td><span class="badge badge-pdf law-region-us">PDF</span></td><td><strong>美國著作權局 AI 政策報告 第一部分:數位複製</strong>。對 AI 生成內容著作權歸屬之權威詮釋。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">US_USCO_AI_Report_Part2_Copyrightability.pdf</span> <span class="priority-star">★★</span></td><td><span class="badge badge-pdf law-region-us">PDF</span></td><td><strong>美國著作權局 AI 政策報告 第二部分:著作物之著作權保護</strong>。第二章文獻回顧必引文獻。</td></tr>
+
+      <tr><td class="filename">📁 <span class="filename-text">TW/</span></td><td><span class="badge badge-folder">資料夾</span></td><td>台灣法規 (5 個 HTML)</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">TW_AI_Basic_Act.html</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-html law-region-tw">HTML</span></td><td><strong>人工智慧基本法</strong>(全 20 條)。2025/12/23 三讀通過,2026/01/14 公布施行。<strong style="color:#C00000;">中央主管機關為國科會(NSTC),不是 MODA</strong>(此為許多媒體報導之常見錯誤)。MODA 在第 5 條(高風險標示)、第 16 條(風險分類框架)扮演關鍵協助角色。<strong>對私部門目前無直接強制處罰權</strong>,但第 18 條要求各部會 2 年內(至 2028/01)完成配套修法,中期合規壓力將顯著上升。本研究第六章(使用者溝通層)、第九章(政策建議)核心法源。<br><strong>★ 官方來源</strong>(論文引用請用):<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093" target="_blank">全國法規資料庫 · pcode H0160093</a></td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">TW_Copyright_Act.html</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-html law-region-tw">HTML</span></td><td><strong>中華民國著作權法</strong>。§90-4 至 §90-12 為網路服務提供者責任 (DMCA-like 通知取下);§65 合理使用對 AI 訓練之適用為新爭點。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">TW_Personal_Data_Protection_Act.html</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-html law-region-tw">HTML</span></td><td><strong>個人資料保護法</strong>。AI 處理個資之合規義務,實務上對齊 GDPR。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">TW_Consumer_Protection_Act.html</span> <span class="priority-star">★★</span></td><td><span class="badge badge-html law-region-tw">HTML</span></td><td><strong>消費者保護法 (含產品責任 §7)</strong>。台灣產品責任之主要法源,目前未明確涵蓋 AI 系統,本研究將提出修法建議。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">TW_Trade_Secrets_Act.html</span> <span class="priority-star">★★</span></td><td><span class="badge badge-html law-region-tw">HTML</span></td><td><strong>營業秘密法</strong>。員工使用 GenAI 工具時之 prompt 外洩、模型記憶營業秘密等議題之適用法源。</td></tr>
+
+      <tr><td class="filename">📁 <span class="filename-text">AI_Models/</span> <span style="color:#8A93AD;font-weight:400;">(待補)</span></td><td><span class="badge badge-folder">資料夾</span></td><td><strong>用途:</strong>下載 AI 模型廠商之專屬授權條款 (與 SPDX 標準授權不同,各家自有規則)。<br><strong>建議下載清單:</strong>
+        <br>• Meta Llama Community License (https://llama.meta.com/llama-downloads/) — 含 7 億 MAU 商業門檻條款
+        <br>• Google Gemma Terms of Use + Prohibited Use Policy (https://ai.google.dev/gemma/terms)
+        <br>• Mistral / Mixtral License (https://mistral.ai/news/)
+        <br>• Microsoft Phi 系列 License (HuggingFace 頁面)
+        <br>• Alibaba Qwen License Agreement
+        <br>• Stable Diffusion / FLUX (CreativeML Open RAIL-M, https://www.licenses.ai)
+        <br><em>多數需先勾選同意條款才能取得,故無法批次下載</em>
+      </td></tr>
+      <tr><td class="filename">📁 <span class="filename-text">Comparative/</span> <span style="color:#8A93AD;font-weight:400;">(待補)</span></td><td><span class="badge badge-folder">資料夾</span></td><td><strong>用途:</strong>放置跨法域比較分析之既有研究 (用以引用、避免重複造輪子)。<br><strong>建議下載清單:</strong>
+        <br>• 律師事務所 (Allen & Overy / Linklaters / Hogan Lovells / DLA Piper) 之 EU AI Act vs US 比較白皮書
+        <br>• Stanford HAI、Brookings、Centre for European Policy Analysis 之比較研究報告
+        <br>• 學術論文比較研究 (透過月旦法學、HeinOnline 取得)
+        <br>• 資策會科技法律研究所 (STLI) 之歐美台比較分析
+      </td></tr>
+      <tr><td class="filename">📁 <span class="filename-text">Litigation/</span> <span style="color:#8A93AD;font-weight:400;">(待補)</span></td><td><span class="badge badge-folder">資料夾</span></td><td><strong>用途:</strong>放置 AI 訴訟案件之訴狀、判決書、和解文件 — 對「AI 訓練資料著作權」「AI 生成內容歸屬」「中介者責任」等議題之實證材料。<br><strong>建議追蹤訴訟:</strong>
+        <br>• Doe v. GitHub (Copilot 集體訴訟,2022 起,N.D. Cal.)
+        <br>• Andersen v. Stability AI (Stable Diffusion 訓練資料,2023 起,N.D. Cal.)
+        <br>• NYT v. OpenAI / Microsoft (2023-12 起,S.D.N.Y.)
+        <br>• Getty Images v. Stability AI (英美雙線,2023 起)
+        <br>• Authors Guild v. OpenAI (2023, S.D.N.Y.)
+        <br>• 中國「羅盒 v. 玩友」(2021,廣州知識產權法院 — GPL 違反首例)
+        <br><em>來源:Stanford CodeX AI Litigation Tracker (https://www.tech-policy.law.stanford.edu)</em>
+      </td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="background:#F7F8FC;color:#1E2761;margin:0;padding:14px 28px 10px;border-top:1px solid #DCE0EC;border-bottom:1px solid #DCE0EC;font-size:15px;font-weight:700;">▎ 父層級分析工具 (Research Artifacts)</h3>
+  <div class="desc" style="background:#FFF8E1;border-bottom:1px solid #DCE0EC;">
+    <strong>說明:</strong>下列檔案為對前述法規所做之系統化整理與比較,屬於<strong>研究分析工具</strong> (非原始法規)。論文撰寫時可直接複製其中之表格、引文、分析架構。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%">檔案</th>
+        <th style="width: 16%">類型</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename"><span class="filename-text">AI_治理法規索引.md</span> <span class="priority-star">★</span></td><td><span class="badge badge-txt">MD</span></td><td><strong>Markdown 版法規入口索引</strong>。除官方 URL 外,還含檔名規範、APA 引用格式快查、學術資料庫連結、訴訟追蹤入口。在 VS Code / Notion / Obsidian 開啟,Ctrl+Click 直接跳轉。</td></tr>
+      <tr><td class="filename"><span class="filename-text">五大歐盟AI治理法規_重點整理_v01.docx</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-docx">DOCX</span></td><td><strong>核心研究文件</strong>。13 頁,逐條摘要 EU AI Act / 新產品責任指令 / DSA / GDPR / AI Liability Directive,含對 AI PC 廠商之含意、APA 7th 引用格式範例、五法規交叉適用之 AI PC 場景模擬。第二章文獻回顧之主要參考。</td></tr>
+      <tr><td class="filename"><span class="filename-text">歐美台_AI治理法規總覽_v01.xlsx</span> <span class="priority-star">★★</span></td><td><span class="badge" style="background:#E6F4EA;color:#0E5E1B;">XLSX</span></td><td><strong>13 部法規鳥瞰</strong> (歐盟 5 + 美國 4 + 台灣 4)。4 個分頁:法規總覽 / 適用時程 (含時間軸) / 對 NB 廠商含意之三層治理對照 / 待補資料 (供日後補充判例與評析)。</td></tr>
+      <tr><td class="filename"><span class="filename-text">EU_AI_Act_條文追蹤板.xlsx</span> <span class="priority-star">★★</span></td><td><span class="badge" style="background:#E6F4EA;color:#0E5E1B;">XLSX</span></td><td>EU AI Act 11 條核心條文之深度追蹤 (Art. 3 / 5 / 6 / 9-15 / 25 / 50 / 51-55 / 56 / 71 / 99 / 113),含風險分級、義務主體、對 NB 廠商含意、子法狀態。</td></tr>
+      <tr><td class="filename"><span class="filename-text">三法域比較工作表.xlsx</span></td><td><span class="badge" style="background:#E6F4EA;color:#0E5E1B;">XLSX</span></td><td>歐美台 10 個維度比較 (主要法源 / AI 系統定義 / 風險分級 / 產品製造者義務 / 中介者責任 / TDM 例外 / AI 生成內容著作權 / SBOM / 執法強度 / 立法時程)。</td></tr>
+      <tr><td class="filename"><span class="filename-text">開源_GenAI_授權條款比較矩陣.xlsx</span> <span class="priority-star">★★</span></td><td><span class="badge" style="background:#E6F4EA;color:#0E5E1B;">XLSX</span></td><td>9 種主流授權矩陣 (Llama / Gemma / Mistral / Apache 2.0 / MIT / Phi / Qwen / Stable Diffusion / BSD)。9 個維度 (商業散布 / MAU 門檻 / 署名 / 修改 / 訓練資料 / 失效條件 / 主要風險)。第二分頁附五項觀察重點,供 Ch.4 撰寫參考。</td></tr>
+      <tr><td class="filename"><span class="filename-text">文獻清單_master_list.xlsx</span> <span class="priority-star">★★</span></td><td><span class="badge" style="background:#E6F4EA;color:#0E5E1B;">XLSX</span></td><td>計畫書附錄 B.1-B.7 共 20 篇核心文獻 (七大類:OSS 授權法 / GenAI 法律 / EU AI Act / 中介者責任 / SBOM / 合規機制 / 研究方法),含狀態欄 (未讀/閱讀中/已讀/已引用)、對應章節、DOI/URL。第二分頁有閱讀進度公式自動統計。</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="background:#F7F8FC;color:#1E2761;margin:0;padding:14px 28px 10px;border-top:1px solid #DCE0EC;border-bottom:1px solid #DCE0EC;font-size:15px;font-weight:700;">▎ 官方原文 URL 入口 (External Sources)</h3>
+  <div class="desc" style="background:#EAF6F4;border-bottom:1px solid #DCE0EC;">
+    <strong>說明:</strong>下列為各法規之官方來源 URL。當你需要查最新版本、子法、修正日期時,直接點擊跳轉。本機 PDF 可能是某時間點的快照,引用最新版本前請確認官方頁面。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 14%">地區</th>
+        <th style="width: 38%">法規</th>
+        <th>官方 URL (Ctrl + Click 開啟)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td><strong>EU AI Act</strong> (2024/1689) ★</td><td><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank">https://eur-lex.europa.eu/eli/reg/2024/1689/oj</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td><strong>新產品責任指令</strong> (2024/2853) ★</td><td><a href="https://eur-lex.europa.eu/eli/dir/2024/2853/oj" target="_blank">https://eur-lex.europa.eu/eli/dir/2024/2853/oj</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td>DSA (2022/2065)</td><td><a href="https://eur-lex.europa.eu/eli/reg/2022/2065/oj" target="_blank">https://eur-lex.europa.eu/eli/reg/2022/2065/oj</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td>GDPR (2016/679)</td><td><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" target="_blank">https://eur-lex.europa.eu/eli/reg/2016/679/oj</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td>AI Liability Directive 草案</td><td><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022PC0496" target="_blank">https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52022PC0496</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU</td><td>AI Act Explorer (條文索引)</td><td><a href="https://artificialintelligenceact.eu/the-act/" target="_blank">https://artificialintelligenceact.eu/the-act/</a></td></tr>
+
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US</td><td>Executive Order 14110 (Biden AI EO)</td><td><a href="https://www.federalregister.gov/documents/2023/11/01/2023-24283/safe-secure-and-trustworthy-development-and-use-of-artificial-intelligence" target="_blank">Federal Register · 14110</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US</td><td>DMCA Section 512 (17 U.S.C. § 512)</td><td><a href="https://www.copyright.gov/title17/92chap5.html" target="_blank">https://www.copyright.gov/title17/92chap5.html</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US</td><td>Section 230 (47 U.S.C. § 230)</td><td><a href="https://www.law.cornell.edu/uscode/text/47/230" target="_blank">https://www.law.cornell.edu/uscode/text/47/230</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US</td><td>USCO AI Policy Reports</td><td><a href="https://www.copyright.gov/ai/" target="_blank">https://www.copyright.gov/ai/</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US</td><td>Colorado SB 24-205</td><td><a href="https://leg.colorado.gov/bills/sb24-205" target="_blank">https://leg.colorado.gov/bills/sb24-205</a></td></tr>
+
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">TW</td><td><strong>人工智慧基本法</strong>(2026/01/14 公布施行)★★★<br><span style="font-size:11px;color:#5A6378;">pcode = H0160093</span></td><td>
+        ★ <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093" target="_blank">全國法規資料庫(法務部官方,正式引用來源)</a><br>
+        <a href="https://law.nstc.gov.tw/LawContent.aspx?id=GL000592" target="_blank">國科會法規查詢系統(主管機關)</a><br>
+        <a href="https://lis.ly.gov.tw/lygazettec/mtcdoc?DN110406" target="_blank">立法院議事系統(三讀通過原始版本)</a><br>
+        <a href="https://moda.gov.tw/press/press-releases/18316" target="_blank">數發部公告</a><br>
+        <span class="filename-text">★ 本機 HTML 版(全 20 條 + 重點註解)</span>
+      </td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">TW</td><td>著作權法</td><td><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017" target="_blank">全國法規資料庫 · J0070017</a></td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">TW</td><td>個人資料保護法</td><td><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021" target="_blank">全國法規資料庫 · I0050021</a></td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">TW</td><td>消費者保護法</td><td><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001" target="_blank">全國法規資料庫 · J0170001</a></td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">TW</td><td>營業秘密法</td><td><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0080028" target="_blank">全國法規資料庫 · J0080028</a></td></tr>
+
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>HeinOnline (政大訂閱)</td><td><a href="https://heinonline.org" target="_blank">https://heinonline.org</a></td></tr>
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>月旦法學知識庫 (政大訂閱)</td><td><a href="https://www.angle.com.tw" target="_blank">https://www.angle.com.tw</a></td></tr>
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>Stanford CodeX AI 訴訟追蹤</td><td><a href="https://www.tech-policy.law.stanford.edu" target="_blank">https://www.tech-policy.law.stanford.edu</a></td></tr>
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>資策會科技法律研究所 (STLI)</td><td><a href="https://stli.iii.org.tw" target="_blank">https://stli.iii.org.tw</a></td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="background:#F7F8FC;color:#1E2761;margin:0;padding:14px 28px 10px;border-top:1px solid #DCE0EC;border-bottom:1px solid #DCE0EC;font-size:15px;font-weight:700;">▎ 法規查詢輔助工具 (Legal Research Tools)</h3>
+  <div class="desc" style="background:#F4F0FE;border-bottom:1px solid #DCE0EC;">
+    <strong>說明:</strong>非法律本身,而是輔助查詢、瀏覽、自診的線上工具。寫論文要查條文、確認義務主體、追蹤訴訟時極為方便。<strong>引用論文時仍須引用官方法規來源,工具僅作為閱讀輔助。</strong>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 14%">類別</th>
+        <th style="width: 30%">工具名稱</th>
+        <th style="width: 26%">用途</th>
+        <th>網址 (Ctrl + Click 開啟)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU AI Act</td><td><strong>AI Act Explorer</strong> ★★★</td><td>EU AI Act 113 條 + 180 段 Recitals 互動瀏覽。可按條文 / 風險等級 / 義務主體 / 時程篩選。<strong>Future of Life Institute 出品</strong>。</td><td><a href="https://artificialintelligenceact.eu/ai-act-explorer/" target="_blank">artificialintelligenceact.eu/ai-act-explorer/</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU AI Act</td><td><strong>AI Act Compliance Checker</strong> ★★</td><td>互動式自診工具:回答幾個問題,告訴你的 AI 系統是否落入 AI Act 範圍、屬於哪個風險等級、有哪些義務。</td><td><a href="https://artificialintelligenceact.eu/assessment/eu-ai-act-compliance-checker/" target="_blank">artificialintelligenceact.eu/assessment/</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU AI Act</td><td>AI Act Newsletter (FLI)</td><td>AI Act 動態追蹤 — 子法、實施規則、執法案例</td><td><a href="https://artificialintelligenceact.eu/newsletter/" target="_blank">artificialintelligenceact.eu/newsletter/</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU AI Act</td><td>EU AI Act 官方專頁 (Commission)</td><td>歐盟委員會 AI Act 官方頁面 — 含子法、實施規則、官方解釋文件</td><td><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank">digital-strategy.ec.europa.eu</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU GDPR</td><td><strong>EDPB Guidelines</strong> ★★</td><td>歐盟個資保護委員會準則 — GDPR 解釋之最權威來源</td><td><a href="https://www.edpb.europa.eu/our-work-tools/general-guidance/guidelines-recommendations-best-practices_en" target="_blank">edpb.europa.eu</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU GDPR</td><td>GDPR Enforcement Tracker</td><td>追蹤所有 GDPR 罰鍰案例 — 含公司、罰金、原因</td><td><a href="https://www.enforcementtracker.com" target="_blank">enforcementtracker.com</a></td></tr>
+      <tr><td style="background:#E8F0FE;color:#1A5FB4;font-weight:700;">EU GDPR</td><td>GDPR-info.eu</td><td>GDPR 全文互動瀏覽 — 條文交叉引用、Recital 對應</td><td><a href="https://gdpr-info.eu" target="_blank">gdpr-info.eu</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US 訴訟</td><td><strong>Stanford CodeX AI Litigation Tracker</strong> ★★</td><td>美國 AI 訴訟追蹤 — Doe v. GitHub、NYT v. OpenAI、Andersen v. Stability AI 等案件進度</td><td><a href="https://www.tech-policy.law.stanford.edu" target="_blank">tech-policy.law.stanford.edu</a></td></tr>
+      <tr><td style="background:#FFF8E1;color:#976D00;font-weight:700;">US 各州</td><td>NCSL AI 立法追蹤</td><td>美國各州 AI 立法追蹤(National Conference of State Legislatures)</td><td><a href="https://www.ncsl.org/technology-and-communication/artificial-intelligence-2024-legislation" target="_blank">ncsl.org/technology/artificial-intelligence</a></td></tr>
+      <tr><td style="background:#FCEEED;color:#B23A38;font-weight:700;">智財</td><td>WIPO Lex</td><td>世界智慧財產組織之全球 IP 法律資料庫,含台灣、歐盟、美國、中國 IP 法規對照</td><td><a href="https://www.wipo.int/wipolex/en/" target="_blank">wipo.int/wipolex/</a></td></tr>
+      <tr><td style="background:#FCEEED;color:#B23A38;font-weight:700;">智財</td><td>USCO AI Initiative</td><td>美國著作權局 AI 政策入口頁 — Part 1/2/3 政策報告與後續發展</td><td><a href="https://www.copyright.gov/ai/" target="_blank">copyright.gov/ai/</a></td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">產業趨勢</td><td><strong>Stanford HAI AI Index Report</strong> ★★</td><td>史丹佛 HAI 年度 AI Index 報告 — 全球最具權威之 AI 產業數據</td><td><a href="https://aiindex.stanford.edu" target="_blank">aiindex.stanford.edu</a></td></tr>
+      <tr><td style="background:#EAF6F4;color:#1B6B6B;font-weight:700;">產業趨勢</td><td>OECD AI Policy Observatory</td><td>OECD AI 政策觀察站 — 全球 1,000+ AI 政策資料庫</td><td><a href="https://oecd.ai" target="_blank">oecd.ai</a></td></tr>
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>SSRN — AI Law eJournal</td><td>SSRN AI 法學論文預印本期刊 — 最新學術論文</td><td><a href="https://www.ssrn.com/index.cfm/en/topic/ai-law/" target="_blank">ssrn.com/topic/ai-law</a></td></tr>
+      <tr><td style="background:#F0E8FE;color:#5A2DA0;font-weight:700;">學術</td><td>Google Scholar</td><td>學術文獻搜尋 — 含 SSCI / TSSCI / 法學期刊</td><td><a href="https://scholar.google.com" target="_blank">scholar.google.com</a></td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============= 授權條款 ============= -->
+<section id="sec-licenses">
+  <h2><span class="icon">📜</span>授權條款 (Open Source Licenses)<span class="count">18 個檔案</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>SPDX 標準清單之開源軟體授權原文,純文字檔。論文第二章 2.1 開源軟體授權法理論基礎、第四章 4.1 主流開源 GenAI 模型授權條款解析時直接引用。每個檔案開頭均有 SPDX 識別、來源 URL、下載日期之標頭。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%">檔案</th>
+        <th style="width: 16%">分類</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename"><span class="filename-text">License_MIT.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">寬鬆</span></td><td>MIT License — 最寬鬆授權。可商用 / 修改 / 再授權,僅須附著作權標示。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_Apache_2.0.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">寬鬆</span></td><td>Apache License 2.0 — 含明確專利授權條款,商用友善。基準授權,常見於 AI 模型 (Mistral 7B 等)。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_BSD_2_Clause.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">寬鬆</span></td><td>BSD 2-Clause "Simplified" License — 簡化 BSD,類似 MIT。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_BSD_3_Clause.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">寬鬆</span></td><td>BSD 3-Clause "New" License — 含「不得使用原作者名稱背書」條款。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_ISC.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">寬鬆</span></td><td>ISC License — 比 MIT 更精簡的寬鬆授權。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_Unlicense.txt</span></td><td><span class="badge" style="background:#EAF6F4;color:#1B6B6B;">公有</span></td><td>The Unlicense — 完全放棄著作權,進入公有領域。</td></tr>
+
+      <tr><td class="filename"><span class="filename-text">License_LGPL_2.1.txt</span></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">弱 Copyleft</span></td><td>GNU Lesser GPL 2.1 — 函式庫使用情境寬鬆。「修改 LGPL 元件是否染色到呼叫端」為長期爭議。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_LGPL_3.0.txt</span></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">弱 Copyleft</span></td><td>GNU Lesser GPL 3.0 — LGPL 升級版。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_MPL_2.0.txt</span></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">弱 Copyleft</span></td><td>Mozilla Public License 2.0 — 檔案層級 copyleft,修改該檔案要釋出,但不擴及整個專案。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_EPL_1.0.txt</span></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">弱 Copyleft</span></td><td>Eclipse Public License 1.0 — 商業友善的 copyleft。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_EPL_2.0.txt</span></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">弱 Copyleft</span></td><td>Eclipse Public License 2.0 — EPL 升級版。常見於企業級 Java 生態。</td></tr>
+
+      <tr><td class="filename"><span class="filename-text">License_GPL_2.0.txt</span></td><td><span class="badge" style="background:#FCEEED;color:#B23A38;">強 Copyleft</span></td><td>GNU General Public License 2.0 — 「染色」效應,衍生作品必須採同樣授權。歷史最久。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_GPL_3.0.txt</span></td><td><span class="badge" style="background:#FCEEED;color:#B23A38;">強 Copyleft</span></td><td>GNU General Public License 3.0 — 加強條款,包含專利防衛。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_AGPL_3.0.txt</span></td><td><span class="badge" style="background:#FCEEED;color:#B23A38;">強 Copyleft</span></td><td>GNU Affero GPL 3.0 — 延伸至網路服務 (SaaS),即使僅 SaaS 提供也須揭露原始碼。最嚴格。</td></tr>
+
+      <tr><td class="filename"><span class="filename-text">License_CC0_1.0.txt</span></td><td><span class="badge" style="background:#F5F5F5;color:#555555;">CC</span></td><td>Creative Commons Zero — 完全放棄著作權,公有領域。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_CC_BY_4.0.txt</span></td><td><span class="badge" style="background:#F5F5F5;color:#555555;">CC</span></td><td>Creative Commons Attribution 4.0 — 須標示原作者。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_CC_BY_SA_4.0.txt</span></td><td><span class="badge" style="background:#F5F5F5;color:#555555;">CC</span></td><td>Creative Commons Attribution-ShareAlike 4.0 — 標示 + 相同方式分享。</td></tr>
+      <tr><td class="filename"><span class="filename-text">License_CC_BY_NC_4.0.txt</span></td><td><span class="badge" style="background:#F5F5F5;color:#555555;">CC</span></td><td>Creative Commons Attribution-NonCommercial 4.0 — 標示 + 非商業使用。AI 訓練資料相關。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============= 公司內部教學 ============= -->
+<section id="sec-internal">
+  <div style="background:#FCEEED;padding:12px 28px;border-bottom:1px solid #DCE0EC;font-size:13px;color:#B23A38;"><strong>⚠ 內部資料區塊:</strong>本區為個案企業之內部教育訓練資料,僅供研究者標註研究背景之用;<strong>不公開檔案內容</strong>,僅留下標題以說明研究範圍涵蓋之教育主題。</div>
+  <h2><span class="icon">🏢</span>公司內部教學 (Internal Training)<span class="count">7 個檔案 / 2 個子資料夾</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>個案企業既有資安與智財教育訓練之教材原檔與筆記摘要。本研究第八章「教育訓練架構設計 (RQ5)」之既有制度盤點與 GAP 分析依據。 <strong>注意:</strong>本資料夾內容涉及個案企業內部資料,論文發表時須以匿名方式處理。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 38%">檔案 / 資料夾</th>
+        <th style="width: 14%">類型</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename"><span class="filename-text">教學.txt</span></td><td><span class="badge badge-txt">TXT</span></td><td>個案企業六門課程清單之原始備忘 (個人筆記)。</td></tr>
+      <tr><td class="filename"><span class="filename-text">既有教育訓練盤點_GAP分析_v01.docx</span></td><td><span class="badge badge-docx">DOCX</span></td><td><strong>★ 核心研究文件</strong>。盤點個案企業 6 門資安/智財訓練課程,對照「三層治理 × 雙軸支援」框架做 GAP 分析,提出 4 個建議新增之 AI 訓練模組 (M1-M4)。</td></tr>
+
+      <tr><td class="filename">📁 <span class="filename-text">教材原檔/</span></td><td><span class="badge badge-folder">資料夾</span></td><td>原始講義 / 簡報檔</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">01_安全護城河_打造共好共榮的供應鏈堡壘.pdf</span></td><td><span class="badge badge-pdf">PDF</span></td><td>第一門課之講義 (數位安全中心發布,27 頁)。三防線架構:評估期 / 合作期 / 維護期。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">01_安全護城河_打造共好共榮的供應鏈堡疊.pptx</span></td><td><span class="badge badge-pptx">PPTX</span></td><td>第一門課之 PowerPoint 原檔 (含完整動畫與配色)。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">02_開源軟體授權與爭議案例.pptx</span></td><td><span class="badge badge-pptx">PPTX</span></td><td>第二門課之 PowerPoint (99 張影格,影片型課程)。涵蓋 Stallman/FSF/四大自由 → 9 種主流授權 → 7 個著名訴訟。</td></tr>
+
+      <tr><td class="filename">📁 <span class="filename-text">筆記摘要/</span></td><td><span class="badge badge-folder">資料夾</span></td><td>個人閱讀後之系統化筆記</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">01_安全護城河_筆記摘要_v01.docx</span></td><td><span class="badge badge-docx">DOCX</span></td><td>第一門課摘要 — 三防線 × 三把關 × 三期間架構,以及與本研究三層治理之對照。</td></tr>
+      <tr class="subfolder"><td class="filename"><span class="filename-text">02_開源軟體授權與爭議案例_筆記摘要_v01.docx</span></td><td><span class="badge badge-docx">DOCX</span></td><td>第二門課摘要 — 含「傳統 OSS 訴訟 → AI 時代訴訟」對照表,直接呼應你的研究問題「AI 很多由 open source 來訓練,未來會有爭議」。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ============= 學術文獻 ============= -->
+<section id="sec-academic">
+  <h2><span class="icon">📚</span>學術文獻 (Academic Literature)<span class="count">1 個本機檔案 + 13 篇推薦論文</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>核心學術論文、書籍 PDF、課程演講資料之收納處。建議分類:B.1 開源軟體授權法、B.2 GenAI 法律、B.3 EU AI Act 評析、B.4 中介者責任、B.5 SBOM、B.6 合規機制設計、B.7 研究方法、B.8 課程與演講、B.9 GenAI 治理(企業/組織)、B.10 邊緣 AI 與 On-device。<strong>檔案來源</strong>:政大 HeinOnline、SSRN、arXiv、Google Scholar、政大課程資料等。
+  </div>
+
+  <h3 style="background:#F7F8FC;color:#1E2761;margin:0;padding:14px 28px 10px;border-top:1px solid #DCE0EC;border-bottom:1px solid #DCE0EC;font-size:15px;font-weight:700;">▎ 已下載到本機(可開啟)</h3>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%">檔案</th>
+        <th style="width: 16%">類型</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename"><span class="filename-text">管202605010政大科_AI科技治理.pdf</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-pdf">PDF</span></td><td><strong>政大科管所「人工智慧與數位治理」課程演講</strong>。詹婷怡(前 NCC 主委、台灣數位信任協會理事長)主講,143 頁。涵蓋 AI 治理全景 + 數位信任框架,可作為第二章文獻回顧之政策視角來源。<br><strong>重點頁碼</strong>:<br>• <strong>P88-97</strong> 五法域對照(EU AI Act / 韓國 / 日本 / 新加坡 / 美國 / 台灣)<br>• <strong>P98</strong> 五要素(風險導向、著作權框架調適、隱私與資料、萬物相連、國際互通)<br>• <strong>P101</strong> Edge AI 2.0(本論文題目「邊緣 AI 裝置」之權威背書)<br>• <strong>P85-86 / P117-120</strong> 從負責任 AI 到可信任 AI 之治理典範轉移<br>• <strong>P123-126</strong> 數位信任四象限(可對照本研究三層治理框架)</td></tr>
+    </tbody>
+  </table>
+
+  <h3 style="background:#F7F8FC;color:#1E2761;margin:0;padding:14px 28px 10px;border-top:1px solid #DCE0EC;border-bottom:1px solid #DCE0EC;font-size:15px;font-weight:700;">▎ 推薦論文清單(請手動下載至 99/學術文獻/)</h3>
+  <div class="desc" style="background:#FFF8E1;border-bottom:1px solid #DCE0EC;font-size:12.5px;">
+    <strong>說明:</strong>下列 13 篇為與本研究最相關之國際學術文獻,優先順序:★★★ 必讀 → ★★ 強烈建議 → ★ 推薦。<strong>下載完成後,請更新本表格之檔案連結。</strong>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 8%">優先</th>
+        <th style="width: 30%">論文 / 期刊</th>
+        <th style="width: 14%">分類</th>
+        <th>內容與引用建議</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="priority-star" style="text-align:center;">★★★</td><td><strong>Schneider, J. et al. (2024). Governance of Generative Artificial Intelligence for Companies.</strong> arXiv:2403.08802 · <a href="https://arxiv.org/abs/2403.08802" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td><strong>第一篇系統處理「企業 GenAI 治理」之文獻</strong>。提出框架:scope / objectives / governance mechanisms。本研究第二章 §2.X(企業 GenAI 治理理論)主要參考。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★★</td><td><strong>Governing Generative AI at Scale: Institutionalizing Alignment for Organizational Purpose</strong>. ICAIR 2025 · <a href="https://papers.academic-conferences.org/index.php/icair/article/view/4374" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td><strong>三維框架:Model Stewardship / Operational Alignment / Strategic Guardrails</strong> — 與本研究「三層治理」結構驚人相似,可作為框架理論支撐之核心引用。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★★</td><td><strong>Empowering Edge Intelligence: A Comprehensive Survey on On-Device AI Models</strong> (ACM Computing Surveys, 2025) · arXiv:2503.06027 · <a href="https://dl.acm.org/doi/full/10.1145/3724420" target="_blank">ACM</a> · <a href="https://arxiv.org/abs/2503.06027" target="_blank">arXiv</a></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">B.10 邊緣 AI</span></td><td><strong>明確處理 On-device AI 之 GDPR 合規、資料治理、用戶同意等議題</strong>。本研究題目「邊緣 AI 裝置」之核心理論支撐。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>The Generative AI Governance Paradox</strong>. Virtus Interpress · <a href="https://virtusinterpress.org/The-generative-artificial-intelligence-governance-paradox-Driving-innovation-while-challenging-global-corporate-oversight-in-multinational-firms.html" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td>跨國企業 GenAI 治理悖論 — <strong>65% 有框架,30% 真合規</strong>。本研究第一章「現況問題」之學術數據佐證。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>Ethical Considerations and Responsible Governance of Generative AI: A Systematic Review</strong>. Premier Science (2025) · <a href="https://premierscience.com/pjai-25-800/" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td>系統性文獻回顧 — 本研究第二章 §2.7 框架統合之主要文獻基礎。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>Governance efficiency and upgrade pathways of international generative AI policies and regulations</strong>. Technology in Society (Elsevier 2025) · <a href="https://www.sciencedirect.com/science/article/abs/pii/S0160791X25002726" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 跨國比較</span></td><td>跨國比較治理路徑 — 第六章三法域比較之學術參照。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>Edge Artificial Intelligence: A Systematic Review of Evolution, Taxonomic Frameworks, and Future Horizons</strong>. arXiv:2510.01439 (2025) · <a href="https://arxiv.org/abs/2510.01439" target="_blank">下載</a></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">B.10 邊緣 AI</span></td><td>邊緣 AI 之可解釋性、法規合規與部署。本研究第四章 §4.5 部署架構選擇參照。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>Deploying AI on Edge: Advancement and Challenges in Edge Intelligence</strong>. MDPI Mathematics (2025) · <a href="https://www.mdpi.com/2227-7390/13/11/1878" target="_blank">下載</a></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">B.10 邊緣 AI</span></td><td>邊緣 AI 跨產業:工業、車載、醫療、消費裝置之合規挑戰。第九章 §9.5 延伸應用之文獻支撐。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★★</td><td><strong>EU AI Act & Secure Edge AI</strong>. Etteplan 白皮書 · <a href="https://www.etteplan.com/about-us/insights/secure-edge-ai-under-ai-act/" target="_blank">下載</a></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">B.10 邊緣 AI</span></td><td>EU AI Act + CRA「孿生支柱」對 Edge AI 之影響。第二章 §2.3 + 第四章參照。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★</td><td><strong>The Governance of Generative AI</strong>. AMCIS 2025 Proceedings · <a href="https://aisel.aisnet.org/amcis2025/sig_osra/sig_osra/30/" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td>美國資訊系統學會年度會議論文,GenAI 治理新觀點。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★</td><td><strong>Edge AI: A survey</strong>. Internet of Things and Cyber-Physical Systems (Elsevier) · <a href="https://www.sciencedirect.com/science/article/pii/S2667345223000196" target="_blank">下載</a></td><td><span class="badge" style="background:#FFF8E1;color:#976D00;">B.10 邊緣 AI</span></td><td>邊緣 AI 技術綜述 — 第一章背景之技術面文獻。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★</td><td><strong>Leveraging Generative AI for Adaptive Compliance Workflows in Enterprise Platforms</strong>. IJRASET (2025) · <a href="https://www.ijraset.com/research-paper/leveraging-generative-ai-for-adaptive-compliance-workflows" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 合規應用</span></td><td>金融業案例:政策更新縮短 40%、稽核發現減少 87%。第八章教育訓練架構之實務參照。</td></tr>
+      <tr><td class="priority-star" style="text-align:center;">★</td><td><strong>(PDF) Governance of Generative AI</strong>. ResearchGate · <a href="https://www.researchgate.net/publication/388651459_Governance_of_Generative_AI" target="_blank">下載</a></td><td><span class="badge" style="background:#F0E8FE;color:#5A2DA0;">B.9 企業治理</span></td><td>ResearchGate 公開預印本,可作為交叉引用補充。</td></tr>
+    </tbody>
+  </table>
+
+  <div class="desc" style="background:#EAF6F4;border-top:1px solid #DCE0EC;font-size:12.5px;">
+    <strong>★ 下載建議:</strong>arXiv 與 Premier Science 等開放期刊可直接下載 PDF;ScienceDirect / ACM Digital Library 須透過政大圖書館 SSO 登入。建議先下載前 5 篇★★★ / ★★ 之核心文獻。
+  </div>
+</section>
+
+<!-- ============= 產業報告 ============= -->
+<section id="sec-industry">
+  <h2><span class="icon">📊</span>產業報告 (Industry Reports)<span class="count">1 個檔案 (持續補充中)</span></h2>
+  <div class="desc">
+    <strong>說明:</strong>產業研究機構之 AI PC 與 AI 治理相關報告。<strong>建議來源</strong>:IDC AI PC Tracker、Gartner GenAI Magic Quadrant、Counterpoint Research、Trendforce、DigiTimes 之 NB 產業 AI 策略分析、Stanford HAI AI Index Report、律所白皮書 (Allen & Overy / Linklaters / Hogan Lovells / DLA Piper)、人工智慧科技基金會 (AIF) 等。
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width: 32%">檔案</th>
+        <th style="width: 16%">類型</th>
+        <th>內容說明</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="filename"><span class="filename-text">2026 台灣產業 AI 化大調查報告.pdf</span> <span class="priority-star">★★★</span></td><td><span class="badge badge-pdf">PDF</span></td><td><strong>人工智慧科技基金會 (AIF) 出版</strong>。57 頁。N=228 (2026/1/31-3/18)。<strong>注意:AIF 董事長即詹婷怡老師</strong>,與學術文獻區詹老師簡報同源,引用時可並列。<br><strong>七個黃金數據(對應論文章節)</strong>:<br>• <strong>P10</strong> — 61.8% 企業 AI 應用未納管控(Shadow AI)→ 第七章<br>• <strong>P12</strong> — AI 治理 22.65 分(三層最低)→ 第二章 + 七章<br>• <strong>P12 / P49</strong> — 邊緣 AI 使用率僅 25%(製造業 AOI 僅 24%)→ <strong>本論文題目市場必要性佐證</strong><br>• <strong>P46</strong> — 85.8% 企業計畫 2026 導入或擴大 AI → 第一章背景<br>• <strong>P47</strong> — 預算前三:資料(51.3%)/帳號(42.7%)/算力含邊緣(34.7%)<br>• <strong>P52</strong> — 第一大建議「AI 治理納入企業核心策略」→ 第七章核心<br>• <strong>P53</strong> — 第三大建議「邊緣 AI 應用推動機制」→ 第九章政策建議<br><strong>引用限制</strong>:抽樣非隨機(AIF 會員為主),ICT 佔 38%,N=228 偏小,引用時應說明。詳細引用文字參見 <code>論文可引用數據速查卡_AIF2026_v01.docx</code>。</td></tr>
+    </tbody>
+  </table>
+</section>
+
+</main>
+
+<footer>
+  <p>📁 <span class="filename-text">回上層 (00_論文_AI PC 智財合規管理)</span>  ·  本索引由 <code>index.html</code> 提供  ·  最後更新:2026-05-10 (新增法規查詢輔助工具區塊)</p>
+  <p>本索引由林宏益建立並維護,作為碩士論文研究材料之公開展示。完整研究進度與其他工件(草稿、訪談記錄、實證數據)以本機 / 校內系統管理,不公開於 GitHub。</p>
+</footer>
+
+</body>
+</html>
